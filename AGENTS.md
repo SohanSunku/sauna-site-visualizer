@@ -108,5 +108,6 @@ sketch and 3D modes, in day and dusk, and check a published link too.
 ## Client material
 
 This repo contains real client material: site photos and renderings in `pics/`,
-and the Banyan Bay and Olive Residence projects. Keep the repo private unless
-the owner decides otherwise. Never commit `.dev.vars` or other secrets.
+and the Banyan Bay and Olive Residence projects. The repo is public, so
+check with the owner before adding more. Never commit `.dev.vars` or other
+secrets.
