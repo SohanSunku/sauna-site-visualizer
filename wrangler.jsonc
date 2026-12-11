@@ -1,0 +1,21 @@
+{
+  // Cloudflare Worker config — deploy with: npx wrangler deploy
+  // One-time setup:
+  //   npx wrangler login
+  //   npx wrangler r2 bucket create sauna-scenes
+  //   npx wrangler secret put PUBLISH_SECRET   (pick any long passphrase)
+  //   npm run build && npx wrangler deploy
+  "name": "sauna-visualizer",
+  "main": "worker/index.ts",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  "r2_buckets": [
+    {
+      "binding": "SCENES",
+      "bucket_name": "sauna-scenes"
+    }
+  ]
+}

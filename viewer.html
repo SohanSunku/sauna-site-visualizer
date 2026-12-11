@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <title>Sauna Site Preview</title>
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: #dfeadd;
+        font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
+      }
+      canvas {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        touch-action: none;
+      }
+      .hud {
+        position: absolute;
+        bottom: 14px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 8px;
+        z-index: 5;
+      }
+      .hud button {
+        font: inherit;
+        font-size: 13px;
+        border: none;
+        border-radius: 8px;
+        padding: 8px 14px;
+        background: rgba(30, 33, 36, 0.85);
+        color: #e8e6e1;
+        cursor: pointer;
+        backdrop-filter: blur(8px);
+      }
+      .hud button.on {
+        background: #d97742;
+        color: #1a130d;
+      }
+      #status {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #4a5a50;
+        font-size: 15px;
+        z-index: 4;
+        pointer-events: none;
+      }
+      .vrail {
+        position: absolute;
+        left: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        display: none;
+        flex-direction: column;
+        gap: 6px;
+        z-index: 5;
+        background: rgba(30, 33, 36, 0.82);
+        border-radius: 10px;
+        padding: 8px;
+        backdrop-filter: blur(8px);
+      }
+      .vrail .vtitle {
+        font-size: 10px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #b8b4ac;
+        padding: 0 2px 2px;
+      }
+      .vrail button {
+        font: inherit;
+        font-size: 13px;
+        border: none;
+        border-radius: 7px;
+        padding: 7px 14px;
+        background: transparent;
+        color: #e8e6e1;
+        cursor: pointer;
+        text-align: left;
+      }
+      .vrail button.on {
+        background: #d97742;
+        color: #1a130d;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="status">Loading the site…</div>
+    <div id="version-rail" class="vrail"></div>
+    <div class="hud">
+      <button id="btn-daylight">Dusk</button>
+      <button id="btn-plan">Plan</button>
+    </div>
+    <script type="module" src="/src/viewer/main.ts"></script>
+  </body>
+</html>
