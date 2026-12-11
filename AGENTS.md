@@ -54,6 +54,9 @@ repo does not grant access to any existing deployment, its secret or its scenes.
   `snap/`, `ui/` (React)
 - `src/viewer/`: `buildScene.ts` builds the scene from a published file
 - `models/`: sample sauna models to import by hand; the app does not load them
+- `pics/`: client reference images; the app does not load them
+- `scripts/make-*.mjs`: generate the two `.sauna` projects in the repo root.
+  Open those with **File → Import .sauna…** for a realistic example
 
 ## How it fits together
 
@@ -102,7 +105,8 @@ React draws only the interface. The 3D scene is plain three.js.
 Run `npm test` and `npm run build`. For visual changes, check the editor in both
 sketch and 3D modes, in day and dusk, and check a published link too.
 
-## Keep out of git
+## Client material
 
-Client photos, client `.sauna` files, generated client layouts and `.dev.vars`
-are git-ignored. Do not commit client names, addresses, plans or secrets.
+This repo contains real client material: site photos and renderings in `pics/`,
+and the Banyan Bay and Olive Residence projects. Keep the repo private unless
+the owner decides otherwise. Never commit `.dev.vars` or other secrets.

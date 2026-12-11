@@ -5,9 +5,3 @@ dist/
 .env*
 .DS_Store
 *.tsbuildinfo
-
-# client material and third-party documents: keep local
-pics/
-*.sauna
-*.pdf
-scripts/make-*.mjs
